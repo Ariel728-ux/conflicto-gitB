@@ -1,0 +1,2 @@
+# conflicto-gitB
+si
